@@ -1,0 +1,25 @@
+{
+  "prompt": "A man showing my Sahara desert",
+  "preset": "cinematic",
+  "aspect": "16:9",
+  "scenes": [
+    {
+      "prompt": "A wide shot of a lone man standing on a towering sand dune, sweeping golden dunes behind him, warm sunset light",
+      "angle": "wide aerial shot",
+      "motion": "smooth dolly",
+      "duration": 6
+    },
+    {
+      "prompt": "The man pointing to the distant horizon, low angle emphasizing the vast scale, wind blowing through sand",
+      "angle": "low angle shot",
+      "motion": "tracking follow",
+      "duration": 6
+    },
+    {
+      "prompt": "Close-up on the man's face with sand particles and emotional expression, dramatic cinematic lighting",
+      "angle": "close-up framing",
+      "motion": "slow zoom",
+      "duration": 4
+    }
+  ]
+}
